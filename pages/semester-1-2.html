@@ -4,15 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>KUET ECE | 1-2 Hub</title>
-    <meta name="description" content="A centralized collection of study materials for KUET Electronics and Communication Engineering.">
-    <meta property="og:title" content="KUET ECE Materials Hub">
-    <meta property="og:description" content="Access lecture notes, books, and question banks for KUET ECE.">
+    <meta name="description" content="Lecture notes, books, question banks, slides, and lab manuals for KUET ECE 1st Year 2nd Semester (1-2).">
+    <meta property="og:title" content="KUET ECE | Semester 1-2 Materials Hub">
+    <meta property="og:description" content="Access notes, books, question banks, and lab resources for KUET ECE 1-2.">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#3b82f6">
     <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            var t = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -52,6 +58,12 @@
             <h1>Academic <span class="highlight">Resources</span> Hub</h1>
             <p>Access all detailed lecture notes, books, and question banks for 1st Year 2nd Semester in one organized space.</p>
         </section>
+
+        <div class="filter-bar">
+            <i class="fa-solid fa-magnifying-glass filter-icon"></i>
+            <input type="search" id="courseSearch" class="filter-input" placeholder="Search courses, codes, or topics (e.g. ECE 1209, Chemistry)..." aria-label="Filter courses">
+            <button type="button" id="clearSearchBtn" class="filter-clear-btn" aria-label="Clear search"><i class="fa-solid fa-xmark"></i></button>
+        </div>
 
         <section class="subject-grid">
             <!-- ECE 1205 -->
@@ -128,7 +140,24 @@
                     <span class="tag">Writing</span>
                 </div>
             </div>
+
+            <!-- 2K23 Materials -->
+            <div class="card archive-banner" onclick="openViewer('2K23 Materials - Previous Batch Archive', 'materials2k23')">
+                <div class="archive-banner-main">
+                    <div class="card-icon"><i class="fa-solid fa-folder-open"></i></div>
+                    <div>
+                        <h3>2K23 Materials</h3>
+                        <p>Previous Batch Resource Archive</p>
+                    </div>
+                </div>
+                <div class="tags">
+                    <span class="tag">2K23 Batch</span>
+                    <span class="tag">Archive</span>
+                </div>
+            </div>
         </section>
+
+        <div id="noResultsMsg" class="empty-filter-msg">No courses match your search.</div>
     </main>
 
     <div class="resource-viewer" id="viewerModal">
@@ -141,13 +170,19 @@
             <div class="viewer-tabs">
                 <button class="tab-btn active" id="notesBtn" onclick="switchTab('notes')">Lecture Notes</button>
                 <button class="tab-btn" id="booksBtn" onclick="switchTab('books')">Books</button>
-                <button class="tab-btn" onclick="switchTab('questions')">Question Bank</button>
+                <button class="tab-btn" id="questionsBtn" onclick="switchTab('questions')">Question Bank</button>
                 <button class="tab-btn" id="slidesBtn" onclick="switchTab('slides')">Slides</button>
                 <button class="tab-btn" id="labManualsBtn" onclick="switchTab('labManuals')">Lab Manuals</button>
-                <button class="tab-btn" id="writingTabBtn" onclick="switchTab('writing')">Writing Part</button>
                 <button class="tab-btn" id="labTabBtn" onclick="switchTab('labs')">Labs (1210)</button>
+                <button class="tab-btn" id="materials2k23Btn" onclick="switchTab('materials2k23')">2K23 Materials</button>
             </div>
-            <iframe id="driveFrame" class="drive-frame" src="about:blank"></iframe>
+            <div class="viewer-body">
+                <div class="viewer-loader" id="viewerLoader">
+                    <div class="viewer-spinner"></div>
+                    <span>Loading Drive folder...</span>
+                </div>
+                <iframe id="driveFrame" class="drive-frame" src="about:blank"></iframe>
+            </div>
             
         </div>
     </div>
@@ -160,17 +195,18 @@
             </div>
             
             <div class="footer-links">
-                <p>Built for Batch 2k25</p>
+                <p>A Complete Repository</p>
                 <span class="separator"></span>
-                <p>Designed by <a href="https://facebook.com/kankonnil" target="_blank" class="designer-link">Kankon Mondal <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+                <p>Designed by <a href="https://facebook.com/kankonnil" target="_blank" rel="noopener noreferrer" class="designer-link">Kankon Mondal <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
             </div>
 
             <div class="footer-bottom">
-                &copy; 2024 Dept. of Electronics & Communication Engineering
+                &copy; 2026 Dept. of Electronics & Communication Engineering
             </div>
         </div>
     </footer>
 
+    <script src="../js/common.js"></script>
     <script src="../js/script-1-2.js"></script>
     <button id="scrollTopBtn" class="scroll-top-btn" onclick="scrollToTop()" aria-label="Scroll to top">
         <i class="fa-solid fa-arrow-up"></i>

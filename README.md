@@ -23,23 +23,37 @@
 Currently, the Hub is populated with organized resource hubs for the following semesters:
 
 ### Semester 1-1
-| Code          | Subject Name                     | Resources Available                            |
-| :------------ | :------------------------------- | :--------------------------------------------- |
-| **ECE 1109**  | Introduction to ECE              | Notes, Books, Questions, Slides, Lab Manuals   |
-| **EEE 1109**  | Basic Electrical Engineering     | Notes, Books, Questions, Labs                  |
-| **MATH 1109** | Differential & Integral Calculus | Notes, Books, Questions                        |
-| **PH 1109**   | Physics                          | Notes, Books, Questions, Slides, Labs, Manuals |
-| **HUM 1109**  | Technical English                | Question Bank, Writing Part                    |
+| Code             | Subject Name                     | Resources Available                                      |
+| :--------------- | :------------------------------- | :------------------------------------------------------- |
+| **ECE 1109**     | Introduction to ECE              | Notes, Books, Questions, Slides, 2k22 Notes, Labs, Manuals |
+| **EEE 1109**     | Basic Electrical Engineering     | Notes, Books, Questions, 2k22 Notes, Labs                |
+| **MATH 1109**    | Differential & Integral Calculus | Notes, Books, Questions                                  |
+| **PH 1109**      | Physics                          | Notes, Books, Questions, Slides, Reza Sir, Labs, Lab Book |
+| **HUM 1109**     | Technical English                | Question Bank, Slides, Writing Part                      |
+| **2K23 Archive** | 2K23 Materials                   | Previous Batch Materials Archive                         |
 
 ### Semester 1-2
-| Code          | Subject Name                     | Resources Available                            |
-| :------------ | :------------------------------- | :--------------------------------------------- |
-| **ECE 1205**  | Science of Engineering Materials | Notes, Books, Questions, Slides                |
-| **ECE 1209**  | Analog Electronics - I           | Notes, Books, Questions, Slides, Labs, Manuals |
-| **CH 1209**   | Chemistry                        | Notes, Books, Questions, Slides, Labs, Manuals |
-| **MATH 1209** | Co-ordinate Geometry & Diff. Eq. | Notes, Books, Questions                        |
-| **CSE 1209**  | Computer Fundamentals & Prog.    | Notes, Books, Questions, Slides, Labs, Manuals |
-| **HUM 1210**  | Technical English Laboratory     | Question Bank                                  |
+| Code             | Subject Name                     | Resources Available                            |
+| :--------------- | :------------------------------- | :--------------------------------------------- |
+| **ECE 1205**     | Science of Engineering Materials | Notes, Books, Questions, Slides                |
+| **ECE 1209**     | Analog Electronics - I           | Notes, Books, Questions, Slides, Labs, Manuals |
+| **CH 1209**      | Chemistry                        | Notes, Books, Questions, Slides, Labs, Manuals |
+| **MATH 1209**    | Co-ordinate Geometry & Diff. Eq. | Notes, Books, Questions                        |
+| **CSE 1209**     | Computer Fundamentals & Prog.    | Books, Questions, Slides, Labs, Manuals        |
+| **HUM 1210**     | Technical English Laboratory     | Lab                                            |
+| **2K23 Archive** | 2K23 Materials                   | Previous Batch Materials Archive               |
+
+### Semester 2-1
+| Code              | Subject Name                         | Resources Available                            |
+| :---------------- | :----------------------------------- | :--------------------------------------------- |
+| **ECE 2101**      | Analog Electronics-II                | Notes, Books, Questions, Slides, Labs, Manuals |
+| **ECE 2103**      | Digital Electronics & Logic Circuits | Notes, Books, Questions, Slides, Labs, Manuals |
+| **ECE 2105**      | Electromagnetic Fields & Waves       | Notes, Books, Questions, Slides                |
+| **ECE 2107**      | Signals and Systems                  | Notes, Books, Questions, Slides, Labs, Manuals |
+| **MATH 2109**     | Vector, Matrix and Transform         | Notes, Books, Questions                        |
+| **CSE 2100**      | Object Oriented Programming Lab      | Labs, Lab Manuals                              |
+| **ME 2110**       | Engineering Drawing                  | Labs, Lab Manuals, SolidWorks                  |
+| **2K23 Archive**  | 2K23 Materials                       | Previous Batch Materials Archive               |
 
 *(Note: Future semesters are structurally ready and equipped with live countdown timers until their respective materials become available.)*
 
@@ -69,7 +83,7 @@ To run this project locally or update resources:
 - `/index.html`: The main Hub homepage.
 - `/pages/`: Contains all 8 individual semester pages.
 - `/css/`: Global stylesheets (`style.css`).
-- `/js/`: Scripts specific to managing configurations per semester (e.g., `script.js` for 1-1, `script-1-2.js` for 1-2).
+- `/js/`: `common.js` (shared UI, navigation, filter, deep-linking, and Drive viewer) plus semester configs (`script.js` for 1-1, `script-1-2.js` for 1-2, `script-2-1.js` for 2-1).
 - `/assets/`: Icons and images, including the standard `favicon.ico`.
 
 ### Updating Drive Links

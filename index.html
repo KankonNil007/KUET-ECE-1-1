@@ -13,6 +13,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            var t = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -77,10 +83,10 @@
             <a href="pages/semester-2-1.html" class="hub-card">
                 <div class="hub-card-header">
                     <div class="hub-card-icon"><i class="fa-solid fa-laptop-code"></i></div>
-                    <span class="status-badge upcoming countdown" data-date="2027-01-01T00:00:00">In 6 Months</span>
+                    <span class="status-badge available">Available</span>
                 </div>
                 <h3>2nd Year 1st Semester</h3>
-                <p>Materials for this semester will be uploaded soon.</p>
+                <p>Access notes, books, and question banks.</p>
             </a>
 
             <!-- Semester 2-2 -->
@@ -145,16 +151,16 @@
             <div class="footer-links">
                 <p>A Complete Repository</p>
                 <span class="separator"></span>
-                <p>Designed by <a href="https://facebook.com/kankonnil" target="_blank" class="designer-link">Kankon Mondal <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+                <p>Designed by <a href="https://facebook.com/kankonnil" target="_blank" rel="noopener noreferrer" class="designer-link">Kankon Mondal <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
             </div>
 
             <div class="footer-bottom">
-                &copy; 2024 Dept. of Electronics & Communication Engineering
+                &copy; 2026 Dept. of Electronics & Communication Engineering
             </div>
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/common.js"></script>
     <button id="scrollTopBtn" class="scroll-top-btn" onclick="scrollToTop()" aria-label="Scroll to top">
         <i class="fa-solid fa-arrow-up"></i>
     </button>

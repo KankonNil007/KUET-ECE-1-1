@@ -3,16 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Semester 2-1 | Coming Soon</title>
-    <meta name="description" content="A centralized collection of study materials for KUET Electronics and Communication Engineering.">
-    <meta property="og:title" content="KUET ECE Materials Hub">
-    <meta property="og:description" content="Access lecture notes, books, and question banks for KUET ECE.">
+    <title>KUET ECE | 2-1 Hub</title>
+    <meta name="description" content="Lecture notes, books, question banks, slides, lab manuals, and SolidWorks resources for KUET ECE 2nd Year 1st Semester (2-1).">
+    <meta property="og:title" content="KUET ECE | Semester 2-1 Materials Hub">
+    <meta property="og:description" content="Access notes, books, question banks, and lab resources for KUET ECE 2-1.">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#3b82f6">
     <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            var t = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -46,35 +52,165 @@
         </nav>
     </header>
 
-    <main class="center-main">
-        <div class="coming-soon-page">
-            <i class="fa-solid fa-compass-drafting coming-soon-icon"></i>
-            <h2>Semester 2-1</h2>
-            <p>Materials for this semester will be uploaded soon.</p>
-            <a href="../index.html" class="btn-back"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+    <main>
+        <section class="hero">
+            <div class="user-badge"><i class="fa-solid fa-user-graduate"></i> Batch 2k24</div>
+            <h1>Academic <span class="highlight">Resources</span> Hub</h1>
+            <p>Access all detailed lecture notes, books, and question banks for 2nd Year 1st Semester in one organized space.</p>
+        </section>
+
+        <div class="filter-bar">
+            <i class="fa-solid fa-magnifying-glass filter-icon"></i>
+            <input type="search" id="courseSearch" class="filter-input" placeholder="Search courses, codes, or topics (e.g. ECE 2101, SolidWorks)..." aria-label="Filter courses">
+            <button type="button" id="clearSearchBtn" class="filter-clear-btn" aria-label="Clear search"><i class="fa-solid fa-xmark"></i></button>
         </div>
+
+        <section class="subject-grid">
+            <!-- ECE 2101 -->
+            <div class="card" onclick="openViewer('ECE 2101 - Analog Electronics-II', 'ece2101')">
+                <div class="card-icon"><i class="fa-solid fa-wave-square"></i></div>
+                <h3>ECE 2101</h3>
+                <p>Analog Electronics-II</p>
+                <div class="tags">
+                    <span class="tag">3.00 Credits</span>
+                    <span class="tag">Lab: ECE 2102 (0.75)</span>
+                </div>
+            </div>
+
+            <!-- ECE 2103 -->
+            <div class="card" onclick="openViewer('ECE 2103 - Digital Electronics and Logic Circuits', 'ece2103')">
+                <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                <h3>ECE 2103</h3>
+                <p>Digital Electronics and Logic Circuits</p>
+                <div class="tags">
+                    <span class="tag">3.00 Credits</span>
+                    <span class="tag">Lab: ECE 2104 (1.50)</span>
+                </div>
+            </div>
+
+            <!-- ECE 2105 -->
+            <div class="card" onclick="openViewer('ECE 2105 - Electromagnetic Fields and Waves', 'ece2105')">
+                <div class="card-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+                <h3>ECE 2105</h3>
+                <p>Electromagnetic Fields and Waves</p>
+                <div class="tags">
+                    <span class="tag">3.00 Credits</span>
+                    <span class="tag">Fields &amp; Waves</span>
+                </div>
+            </div>
+
+            <!-- ECE 2107 -->
+            <div class="card" onclick="openViewer('ECE 2107 - Signals and Systems', 'ece2107')">
+                <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <h3>ECE 2107</h3>
+                <p>Signals and Systems</p>
+                <div class="tags">
+                    <span class="tag">3.00 Credits</span>
+                    <span class="tag">Lab: ECE 2108 (0.75)</span>
+                </div>
+            </div>
+
+            <!-- MATH 2109 -->
+            <div class="card" onclick="openViewer('MATH 2109 - Vector, Matrix and Transform', 'math2109')">
+                <div class="card-icon"><i class="fa-solid fa-square-root-variable"></i></div>
+                <h3>MATH 2109</h3>
+                <p>Vector, Matrix and Transform</p>
+                <div class="tags">
+                    <span class="tag">3.00 Credits</span>
+                    <span class="tag">Vectors &amp; Matrices</span>
+                </div>
+            </div>
+
+            <!-- CSE 2100 -->
+            <div class="card" onclick="openViewer('CSE 2100 - Object Oriented Programming Laboratory', 'cse2100')">
+                <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                <h3>CSE 2100</h3>
+                <p>Object Oriented Programming Laboratory</p>
+                <div class="tags">
+                    <span class="tag">0.75 Credits</span>
+                    <span class="tag">OOP Lab</span>
+                </div>
+            </div>
+
+            <!-- ME 2110 -->
+            <div class="card" onclick="openViewer('ME 2110 - Engineering Drawing', 'me2110')">
+                <div class="card-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                <h3>ME 2110</h3>
+                <p>Engineering Drawing</p>
+                <div class="tags">
+                    <span class="tag">0.75 Credits</span>
+                    <span class="tag">SolidWorks</span>
+                </div>
+            </div>
+
+            <!-- 2K23 Materials -->
+            <div class="card archive-banner" onclick="openViewer('2K23 Materials - Previous Batch Archive', 'materials2k23')">
+                <div class="archive-banner-main">
+                    <div class="card-icon"><i class="fa-solid fa-folder-open"></i></div>
+                    <div>
+                        <h3>2K23 Materials</h3>
+                        <p>Previous Batch Resource Archive</p>
+                    </div>
+                </div>
+                <div class="tags">
+                    <span class="tag">2K23 Batch</span>
+                    <span class="tag">Archive</span>
+                </div>
+            </div>
+        </section>
+
+        <div id="noResultsMsg" class="empty-filter-msg">No courses match your search.</div>
     </main>
+
+    <div class="resource-viewer" id="viewerModal">
+        <div class="viewer-content">
+            <div class="viewer-header">
+                <h2 id="modalTitle">Subject Name</h2>
+                <button class="close-btn" onclick="closeViewer()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <div class="viewer-tabs">
+                <button class="tab-btn active" id="notesBtn" onclick="switchTab('notes')">Lecture Notes</button>
+                <button class="tab-btn" id="booksBtn" onclick="switchTab('books')">Books</button>
+                <button class="tab-btn" id="questionsBtn" onclick="switchTab('questions')">Question Bank</button>
+                <button class="tab-btn" id="slidesBtn" onclick="switchTab('slides')">Slides</button>
+                <button class="tab-btn" id="labTabBtn" onclick="switchTab('labs')">Labs</button>
+                <button class="tab-btn" id="labManualsBtn" onclick="switchTab('labManuals')">Lab Manuals</button>
+                <button class="tab-btn" id="solidworksBtn" onclick="switchTab('solidworks')">SolidWorks</button>
+                <button class="tab-btn" id="materials2k23Btn" onclick="switchTab('materials2k23')">2K23 Materials</button>
+            </div>
+            <div class="viewer-body">
+                <div class="viewer-loader" id="viewerLoader">
+                    <div class="viewer-spinner"></div>
+                    <span>Loading Drive folder...</span>
+                </div>
+                <iframe id="driveFrame" class="drive-frame" src="about:blank"></iframe>
+            </div>
+            
+        </div>
+    </div>
 
     <footer>
         <div class="footer-content">
             <div class="footer-logo">
                 <i class="fa-solid fa-microchip"></i>
-                <span>KUET ECE Materials Hub</span>
+                <span>KUET ECE</span>
             </div>
             
             <div class="footer-links">
                 <p>A Complete Repository</p>
                 <span class="separator"></span>
-                <p>Designed by <a href="https://facebook.com/kankonnil" target="_blank" class="designer-link">Kankon Mondal <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+                <p>Designed by <a href="https://facebook.com/kankonnil" target="_blank" rel="noopener noreferrer" class="designer-link">Kankon Mondal <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
             </div>
 
             <div class="footer-bottom">
-                &copy; 2024 Dept. of Electronics & Communication Engineering
+                &copy; 2026 Dept. of Electronics & Communication Engineering
             </div>
         </div>
     </footer>
 
-    <script src="../js/script.js"></script>
+    <script src="../js/common.js"></script>
+    <script src="../js/script-2-1.js"></script>
     <button id="scrollTopBtn" class="scroll-top-btn" onclick="scrollToTop()" aria-label="Scroll to top">
         <i class="fa-solid fa-arrow-up"></i>
     </button>
